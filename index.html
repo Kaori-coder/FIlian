@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>OPERATION: THE FILIAN THAT WASN'T</title>
+
+	<style>@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Special+Elite&display=swap');
+:root {
+    --bg: #090b0a;
+    --panel: #111512;
+    --green: #9dbb9e;
+    --red: #b63b3b;    
+    --muted: #68746b;  
+    --border: #29332b;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: var(--bg);
+    color: #d5ded5;
+    font-family: 'Share Tech Mono', monospace;
+}
+header {
+    padding: 45px 8%;
+    border-bottom: 1px solid var(--border);
+    background: linear-gradient(135deg, #101812, #090b0a);
+}
+.warning {
+    color: var(--red);
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+h1 {
+    font-family: 'Special Elite', serif;
+    font-size: clamp(28px, 5vw, 55px);
+    margin: 20px 0 10px;
+    color: #dce8dc;
+}
+.subtitle {
+    color: var(--muted);
+    font-size: 13px;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px 8%;
+    border-bottom: 1px solid var(--border);
+}
+nav button {
+    background: transparent;
+    color: var(--green);
+    border: 1px solid var(--border);
+    padding: 10px 15px;
+    font-family: inherit;
+    cursor: pointer;
+}
+nav button:hover,
+nav button.active {
+    background: #253327;
+    border-color: var(--green);
+}
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 6%;
+}
+section {
+    display: none;
+}
+section.active {
+    display: block;
+}
+h2 {
+    font-family: 'Special Elite', serif;    color: var(--green);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+}
+.panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 22px;
+    margin: 18px 0;
+}
+.label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+.tag {
+    display: inline-block;
+    padding: 4px 8px;
+    font-size: 10px;
+    border: 1px solid var(--red);
+    color: #e18a8a;
+    margin-bottom: 12px;
+}
+.tag.green {
+    border-color: var(--green);
+    color: var(--green);
+}
+.timeline {
+    border-left: 2px solid var(--border);
+    margin-left: 8px;
+    padding-left: 25px;
+}
+.event {
+    margin: 25px 0;
+    position: relative;
+}
+.event::before {
+    content: "";
+    position: absolute;
+    left: -32px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    background: var(--red);
+    border-radius: 50%;
+}
+.date {
+    color: var(--red);
+    font-size: 12px;
+}
+.board {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+.note {
+    background: #1a1b15;
+    border: 1px solid #66553a;
+    padding: 18px;
+    transform: rotate(-1deg);
+}
+.note:nth-child(even) {
+    transform: rotate(1deg);
+}
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    background: #080b09;
+    color: white;
+    border: 1px solid var(--border);
+    font-family: inherit;
+    margin: 8px 0 15px;
+}
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+.action {
+    background: #263a2a;
+    border: 1px solid var(--green);
+    color: var(--green);
+    padding: 12px 20px;
+    cursor: pointer;
+    font-family: inherit;
+}
+.action:hover {
+    background: #344c38;
+}
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 35px 15px;
+    border-top: 1px solid var(--border);
+    font-size: 11px;
+}
+.disclaimer {
+    color: #a58e70;
+    font-size: 12px;
+    line-height: 1.7;
+}
+</style>
+</head>
+
+<body>
+
+	<header>
+	    <div class="warning">◉ CLASSIFIED // RESTRICTED ACCESS</div>
+	        <h1>THE FILIAN THAT WASN'T</h1>
+	            <div class="subtitle">        
+	            	OPERATION 001 — DIGITAL IDENTITY INVESTIGATION
+	            </div>
+	        </header>
+
+	        <nav>
+	            <button class="active" onclick="showTab('overview',this)">OVERVIEW</button>
+	            <button onclick="showTab('timeline',this)">TIMELINE</button>
+	            <button onclick="showTab('board',this)">THEORY BOARD</button>
+	            <button onclick="showTab('evidence',this)">EVIDENCE</button>
+	            <button onclick="showTab('notes',this)">INVESTIGATOR LOG</button>
+	        </nav>
+	        <main>
+	        	<section id="overview" class="active">
+	        		<div class="tag">CASE STATUS: OPEN</div>
+	        		<h2>01 / THE INVESTIGATION</h2>
+	        		<div class="panel">
+	        			<div class="label">PRIMARY QUESTION</div>
+	        			        <h3>What actually happened to flippinFilian?</h3>
+	        			        <p>            
+	        			        	A digital disappearance. A mysterious ARG.
+	        			            A community searching for answers.        
+	        			        </p>        
+	        			        <p>            
+	        			        This archive separates documented events,
+	        			        unverified reports and fictional hypotheses.
+	        			        </p>
+	        			    </div>    
+	        			    <div class="panel">        
+	        			    	<div class="label">CENTRAL HYPOTHESIS</div>        
+	        			    	<h3>The Twin Replacement Theory</h3>        
+	        			    	<p>            
+	        			    	What if the public identity known as Filian            
+	        			        was maintained by someone other than the            
+	        			        original performer?        
+	        			        </p>
+	        			    	        <span class="tag">UNVERIFIED SPECULATION</span>
+	        			    </div>    
+	        			    <p class="disclaimer">
+        IMPORTANT: This is a speculative fan investigation.
+        There is no evidence that Filian died, had a twin
+        replacement, or that her family participated in
+        a cover-up. These are fictional hypotheses,
+        not allegations of fact.
+    </p>
+</section>
+
+<section id="timeline">
+    <h2>02 / CHRONOLOGY</h2>
+    <div class="timeline" id="timelineList">
+        <div class="event">
+            <div class="date">DECEMBER 2025</div>
+            <h3>Reported streaming hiatus</h3>
+            <p>Verify the final stream and its date using archived sources.</p>
+        </div>
+
+        <div class="event">
+            <div class="date">MAY 2026</div>
+            <h3>Digital content wipe</h3>
+            <p>Investigate deleted accounts and unavailable videos.</p>
+        </div>
+
+        <div class="event">
+            <div class="date">JUNE 2026</div>
+            <h3>The ARG</h3>
+            <p>Investigate The Wall and community discoveries.</p>
+        </div>
+
+        <div class="event">
+            <div class="date">NOVEMBER 2026</div>
+            <h3>Unresolved questions</h3>
+            <p>Continue searching for primary-source statements.</p>
+        </div>
+    </div>
+</section>
+<section id="board">
+    <h2>03 / THEORY BOARD</h2>
+
+    <div class="board">
+        <div class="note">
+            <span class="tag">THEORY A</span>
+            <h3>The Twin Replacement</h3>
+            <p>An identical twin supposedly assumes the public identity.</p>
+        </div>
+
+        <div class="note">
+            <span class="tag">THEORY B</span>
+            <h3>The Ultimate ARG</h3>
+            <p>The disappearance itself is part of a larger fictional narrative.</p>
+        </div>
+
+        <div class="note">
+            <span class="tag">THEORY C</span>
+            <h3>The Mask</h3>
+            <p>The public persona and the private performer are deliberately separate identities.</p>
+        </div>
+        <div class="note">
+            <span class="tag">THEORY D</span>
+            <h3>The Rebrand</h3>
+            <p>The disappearance marks the end of one creative identity and potentially the beginning of another.</p>
+        </div>
+    </div>
+</section>
+
+<section id="evidence">
+    <h2>04 / EVIDENCE DATABASE</h2>
+
+    <div class="panel">
+        <span class="tag green">DOCUMENTED EVENT TO VERIFY</span>
+        <h3>Mass content deletion</h3>
+        <p>Find archived channel snapshots and original announcements.</p>
+    </div>
+
+    <div class="panel">
+        <span class="tag green">DOCUMENTED EVENT TO VERIFY</span>
+        <h3>Interactive ARG</h3>
+        <p>Collect original ARG pages, timestamps and official posts.</p>
+    </div>
+
+    <div class="panel">
+        <span class="tag">UNVERIFIED</span>
+        <h3>Mother's statement</h3>
+        <p>Locate the original statement before drawing conclusions.</p>
+    </div>
+
+    <div class="panel">
+        <span class="tag">NO SUPPORTING EVIDENCE</span>
+        <h3>Identical twin hypothesis</h3>
+        <p>Currently a fictional theory without corroboration.</p>
+    </div>
+</section>
+
+<section id="notes">
+    <h2>05 / INVESTIGATOR LOG</h2>
+
+    <div class="panel">
+        <label for="noteTitle">ENTRY TITLE</label>
+        <input id="noteTitle" placeholder="Enter investigation title...">
+
+        <label for="noteBody">OBSERVATION / THEORY</label>
+        <textarea id="noteBody" placeholder="Write your findings here..."></textarea>
+
+        <button class="action" onclick="addNote()">ADD TO LOG</button>
+    </div>
+
+    <div id="logEntries"></div>
+</section>
+
+</main>
+<footer>
+    OPERATION: THE FILIAN THAT WASN'T<br>
+    UNOFFICIAL FAN PROJECT // NOT AFFILIATED WITH FILIAN
+</footer>
+
+<script>
+function showTab(id, button) {
+    document.querySelectorAll('main section').forEach(section => {
+        section.classList.remove('active');
+    });
+
+    document.getElementById(id).classList.add('active');
+
+    document.querySelectorAll('nav button').forEach(btn => {
+        btn.classList.remove('active');
+    });
+
+    button.classList.add('active');
+}
+
+function addNote() {
+    const title = document.getElementById('noteTitle').value.trim();
+    const body = document.getElementById('noteBody').value.trim();
+
+    if (!title || !body) {
+        alert('Both fields are required.');
+        return;
+    }
+
+    const entry = document.createElement('div');
+    entry.className = 'panel';
+
+    const heading = document.createElement('h3');
+    heading.textContent = title;
+
+    const paragraph = document.createElement('p');
+    paragraph.textContent = body;
+
+    const label = document.createElement('span');
+    label.className = 'tag';
+    label.textContent = 'INVESTIGATOR NOTE';
+
+    entry.append(label, heading, paragraph);
+
+    document.getElementById('logEntries').prepend(entry);
+
+    document.getElementById('noteTitle').value = '';
+    document.getElementById('noteBody').value = '';
+}
+</script>
+
+</body>
+</html>
